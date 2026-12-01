@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-11-30T08:21:23+00:00",
+  "generated_at_utc": "2026-12-01T02:01:25+00:00",
   "validation": "URL format and public address checks; backup ranking; URL dedup; DNS-family lookup. No bandwidth/stream tests.",
   "count": {
-    "all": 14659,
+    "all": 14642,
     "china": 2487,
-    "global": 13712,
-    "loop": 2279,
-    "ipv4": 14136,
-    "ipv6": 4825
+    "global": 13694,
+    "loop": 2278,
+    "ipv4": 14108,
+    "ipv6": 4823
   },
-  "candidates": 16857,
+  "candidates": 16840,
   "discarded": {
-    "duplicate": 358,
+    "duplicate": 359,
     "backup_cap": 300
   },
   "sources": [
@@ -59,7 +59,7 @@
     },
     {
       "name": "iptv-org-world",
-      "entries": 11594,
+      "entries": 11577,
       "ok": true,
       "error": ""
     },
@@ -83,19 +83,19 @@
     },
     {
       "name": "iptv-org-movies",
-      "entries": 786,
+      "entries": 782,
       "ok": true,
       "error": ""
     },
     {
       "name": "iptv-org-series",
-      "entries": 477,
+      "entries": 478,
       "ok": true,
       "error": ""
     },
     {
       "name": "iptv-org-animation",
-      "entries": 169,
+      "entries": 172,
       "ok": true,
       "error": ""
     },
