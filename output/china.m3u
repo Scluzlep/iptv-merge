@@ -609,10 +609,14 @@ https://iptv-search.com/play/mn34fp9poek8j1sg/e3e0c1cf
 https://iptv-search.com/play/mn34g15sfb0rwzzn/0f3a4e38
 #EXTINF:-1 tvg-id="ChifengComprehensiveNewsChanel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/cfxwzhpd.jpg" group-title="国内 · News",Chifeng Comprehensive News Chanel
 http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
+#EXTINF:-1 tvg-id="ChinaenVivo.cn@SD" tvg-logo="https://i.imgur.com/xN3thUv.png" group-title="国内 · Culture;Documentary",China en Vivo
+https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
 #EXTINF:-1 tvg-id="ChinaTravel.cn@SD" tvg-logo="https://i.imgur.com/vSgY3CD.png" group-title="国内 · Culture;Documentary;Travel",China Travel
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 #EXTINF:-1 tvg-id="ChinaWeatherChannel.cn@SD" tvg-logo="https://i.imgur.com/syNwDpg.png" group-title="国内 · Weather",China Weather Channel [Not 24/7]
 http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8
+#EXTINF:-1 tvg-id="ChineMerveille.cn@SD" tvg-logo="https://i.imgur.com/FlbLRC4.png" group-title="国内 · Culture;Documentary",Chine Merveille
+https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
 #EXTINF:-1 tvg-id="ChuxiongNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg" group-title="国内 · News",Chuxiong News Channel [Not 24/7]
 http://hwapi.yntv.net/ew265l/848y54.m3u8
 #EXTINF:-1 tvg-id="ChuzhouNewsChannel.cn@SD" tvg-logo="https://i.imgur.com/9JfZJRv.png" group-title="国内 · News",Chuzhou News Channel
@@ -631,6 +635,8 @@ http://fm971.cityfm.tw:8080/971.mp3
 https://i.mjh.nz/SamsungTVPlus/USBA3800005NI.m3u8
 #EXTINF:-1 tvg-name="Classic FM" tvg-logo="https://live.fanmingming.cn/tv/Classic FM.png" group-title="国内 · 📻广播电台",Classic FM
 http://ice-sov.musicradio.com/ClassicFM
+#EXTINF:-1 tvg-id="CloseUpChina.cn@SD" tvg-logo="https://i.imgur.com/Erol9gj.png" group-title="国内 · Culture;Documentary",Close-Up China
+https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
 #EXTINF:-1 tvg-name="CNA亚洲新闻" tvg-logo="https://live.fanmingming.cn/tv/CNA亚洲新闻.png" group-title="国内 · 📻广播电台",CNA亚洲新闻
 https://14033.live.streamtheworld.com/938NOW_PREM.aac
 #EXTINF:-1 tvg-name="CNA新加坡亚洲新闻台" tvg-logo="https://live.fanmingming.cn/tv/CNA新加坡亚洲新闻台.png" group-title="国内 · 🌏国际电视",CNA新加坡亚洲新闻台

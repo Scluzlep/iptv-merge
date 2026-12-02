@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-12-01T02:01:25+00:00",
+  "generated_at_utc": "2026-12-02T02:27:54+00:00",
   "validation": "URL format and public address checks; backup ranking; URL dedup; DNS-family lookup. No bandwidth/stream tests.",
   "count": {
-    "all": 14642,
-    "china": 2487,
-    "global": 13694,
-    "loop": 2278,
-    "ipv4": 14108,
-    "ipv6": 4823
+    "all": 14503,
+    "china": 2490,
+    "global": 13514,
+    "loop": 2213,
+    "ipv4": 14037,
+    "ipv6": 4791
   },
-  "candidates": 16840,
+  "candidates": 16661,
   "discarded": {
-    "duplicate": 359,
+    "duplicate": 357,
     "backup_cap": 300
   },
   "sources": [
@@ -59,37 +59,37 @@
     },
     {
       "name": "iptv-org-world",
-      "entries": 11577,
+      "entries": 11465,
       "ok": true,
       "error": ""
     },
     {
       "name": "iptv-org-pluto-us",
-      "entries": 397,
+      "entries": 393,
       "ok": true,
       "error": ""
     },
     {
       "name": "iptv-org-samsung-us",
-      "entries": 394,
+      "entries": 378,
       "ok": true,
       "error": ""
     },
     {
       "name": "iptv-org-pluto-ca",
-      "entries": 205,
+      "entries": 201,
       "ok": true,
       "error": ""
     },
     {
       "name": "iptv-org-movies",
-      "entries": 782,
+      "entries": 746,
       "ok": true,
       "error": ""
     },
     {
       "name": "iptv-org-series",
-      "entries": 478,
+      "entries": 471,
       "ok": true,
       "error": ""
     },
