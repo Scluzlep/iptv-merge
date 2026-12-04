@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-04T07:56:17+00:00",
+  "generated_at_utc": "2026-12-04T20:50:59+00:00",
   "validation": "URL format and public address checks; backup ranking; URL dedup; DNS-family lookup. No bandwidth/stream tests.",
   "count": {
     "all": 14491,
     "china": 2490,
     "global": 13494,
     "loop": 2205,
-    "ipv4": 14022,
-    "ipv6": 4788
+    "ipv4": 14023,
+    "ipv6": 4793
   },
   "candidates": 16640,
   "discarded": {
