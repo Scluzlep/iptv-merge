@@ -721,8 +721,12 @@ https://i.mjh.nz/SamsungTVPlus/USBD12000255B.m3u8
 https://d12a2vxqkkh1bo.cloudfront.net/hls/1080p/playlist.m3u8
 #EXTINF:-1 tvg-name="&Flix HD" tvg-logo="https://live.fanmingming.cn/tv/&Flix HD.png" group-title="国内 · 🌏国际电视",&Flix HD
 http://89.187.177.137:8081/&FLIX/index.m3u8
+#EXTINF:-1 tvg-id="FujianChildrensChannel.cn@SD" tvg-logo="https://i.imgur.com/0lhiBNa.png" group-title="国内 · Kids",Fujian Children's Channel
+http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 #EXTINF:-1 tvg-id="FujianComprehensiveChannel.cn@SD" tvg-logo="https://i.imgur.com/rePTGa6.png" group-title="国内 · General",Fujian Comprehensive Channel
 http://120.39.52.202:5140/福建综合
+#EXTINF:-1 tvg-id="FujianStraitsTV.cn@SD" tvg-logo="https://i.imgur.com/oNM7aiL.png" group-title="国内 · Undefined",Fujian Straits TV
+http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 #EXTINF:-1 tvg-name="FXX" tvg-logo="https://live.fanmingming.cn/tv/FXX.png" group-title="国内 · 🌏国际电视",FXX
 http://livex.pop-app.live/s4n/poplive/ch523/playlist.m3u8
 #EXTINF:-1 tvg-name="GB News" tvg-logo="https://live.fanmingming.cn/tv/GB News.png" group-title="国内 · 🌏国际电视",GB News
@@ -1182,6 +1186,8 @@ http://streamsy.online:2999/coachj88/N93DPKS9pJ/247
 https://wildearth-plex.amagi.tv/masterR1080p.m3u8
 #EXTINF:-1 tvg-name="Wild Planet" tvg-logo="https://live.fanmingming.cn/tv/Wild Planet.png" group-title="国内 · 🌏国际电视",Wild Planet
 https://i.mjh.nz/SamsungTVPlus/GBBB5000002PL.m3u8
+#EXTINF:-1 tvg-id="XiamenStarTVChina.cn@SD" tvg-logo="https://i.imgur.com/vDwOXvz.png" group-title="国内 · Undefined",Xiamen Star TV China
+http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 #EXTINF:-1 tvg-id="XianBusinessInformationChannel.cn@SD" tvg-logo="https://i.imgur.com/dzdiY4O.png" group-title="国内 · Business",Xi'an Business Information Channel [Not 24/7]
 http://stream2.xiancity.cn/xatv3/playlist.m3u8
 #EXTINF:-1 tvg-id="XianSilkRoadChannel.cn@SD" tvg-logo="https://i.imgur.com/52i1Qnz.png" group-title="国内 · Undefined",Xi'an Silk Road Channel [Not 24/7]
