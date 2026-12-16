@@ -796,6 +796,8 @@ https://jmp2.uk/plu-5f8ed1ff5c39700007e2204a.m3u8
 https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8
 #EXTINF:-1 tvg-id="CineAmor.us@SD" group-title="轮播 / FAST · 影视动漫",Cine Amor
 https://jmp2.uk/plu-5f5136317aedfb0007016f93.m3u8
+#EXTINF:-1 tvg-id="CineAr.ar@SD" tvg-logo="https://i.imgur.com/Iozv4tT.png" group-title="轮播 / FAST · Movies",Cine.Ar
+http://200.50.155.180:8010/play/a0h12/index.m3u8
 #EXTINF:-1 tvg-id="Cineaventura.us@SD" group-title="轮播 / FAST · 影视动漫",Cine aventura
 https://jmp2.uk/plu-60fb2f47c133270007327375.m3u8
 #EXTINF:-1 tvg-id="CinebyPlutoTV.de@FR" tvg-logo="https://images.pluto.tv/channels/5f8ed0f17564a300082b676a/colorLogoPNG_1775048900088.png" group-title="轮播 / FAST · Movies",Cine by Pluto TV
@@ -1174,6 +1176,8 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/disney_jr.stream/playlist.m3u8
 https://saran-live.ercdn.net/disneyjunior/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="轮播 / FAST · 影视动漫",Divorce Court
 https://d2ydcdd81wyosr.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="DMCDrama.eg@SD" tvg-logo="https://i.imgur.com/OOXylJI.png" group-title="轮播 / FAST · Series",DMC Drama
+http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
 #EXTINF:-1 tvg-id="DocMartin.us@CA" group-title="轮播 / FAST · 影视动漫",Doc Martin
 https://jmp2.uk/plu-62e922f6675f71000736db3b.m3u8
 #EXTINF:-1 tvg-id="DoctorWhoClassic.us@US" group-title="轮播 / FAST · 影视动漫",Doctor Who Classic
@@ -1436,7 +1440,7 @@ https://31u.duckdns.org/hls/stream.m3u8
 https://d38sud5af047z8.cloudfront.net/ftveu.m3u8
 #EXTINF:-1 tvg-id="FreeTVMovies10Stars.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png" group-title="轮播 / FAST · Movies",FreeTV Movies 10 Stars
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il@SD" tvg-logo="https://cms.freetv.tv/uploads/feelgood1_ee5753ba4b.png" group-title="轮播 / FAST · Movies",FreeTV Movies Feel Good
+#EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il@SD" tvg-logo="https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png" group-title="轮播 / FAST · Movies",FreeTV Movies Feel Good
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="FrequenceNovelas.fr@SD" tvg-logo="https://i.imgur.com/fEjNAps.png" group-title="轮播 / FAST · Series",Frequence Novelas
 https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
@@ -2838,6 +2842,10 @@ https://d14kyo3ex6k293.cloudfront.net/playlist.m3u8
 https://cdn.pishow.tv/ott/live/233/master.m3u8
 #EXTINF:-1 tvg-id="OSNMoviesAction.ae@SD" tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="轮播 / FAST · Movies",OSN Movies Action
 http://116.90.120.151:8000/play/a0ax/index.m3u8
+#EXTINF:-1 tvg-id="OSNMoviesHollywood.ae@SD" tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="轮播 / FAST · Movies",OSN Movies Hollywood
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
+#EXTINF:-1 tvg-id="OSNSeriesPrime.ae@SD" tvg-logo="https://i.imgur.com/5UO3QHi.png" group-title="轮播 / FAST · Series",OSN Series Prime
+http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
 #EXTINF:-1 tvg-id="OutdoorAmerica.us@SD" group-title="轮播 / FAST · 影视动漫",Outdoor America
 https://d1e354daam8g5r.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="OuterSphere.us@SD" group-title="轮播 / FAST · 影视动漫",OuterSphere
@@ -3911,6 +3919,8 @@ https://d6ef3usc6d9cl.cloudfront.net/Tastemade_Travel.m3u8
 https://jmp2.uk/plu-62e9186f8b685d000773cf58.m3u8
 #EXTINF:-1 tvg-id="TCM.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="轮播 / FAST · Classic;Movies",TCM
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
+#EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600" group-title="轮播 / FAST · Movies",TCM Middle East
+http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
 #EXTINF:-1 tvg-id="TCM.us@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="轮播 / FAST · Classic;Movies",TCM West
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="" group-title="轮播 / FAST · 影视动漫",Team Liquid
