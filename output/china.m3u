@@ -86,7 +86,7 @@ https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
 #EXTINF:-1 tvg-name="Bread TV面包台" tvg-logo="https://live.fanmingming.cn/tv/Bread TV面包台.png" group-title="国内 · 💻数字电视",Bread TV面包台
 https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
 #EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn@SD" tvg-logo="https://i.imgur.com/t8X4wPZ.png" group-title="国内 · Kids",BRTV Kaku Childrens Channel
-http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
+http://221.120.140.115:8000/play/a01f
 #EXTINF:-1 tvg-logo="https://epg.yang-1989.xyz/logo/哔哩哔哩.png" group-title="国内 · •游戏「赛事」",「B站」CS 2
 https://cdn.ttvb.eu.org/bilibili/21622811
 #EXTINF:-1 tvg-logo="https://epg.yang-1989.xyz/logo/哔哩哔哩.png" group-title="国内 · •游戏「赛事」",「B站」JJ斗地主
