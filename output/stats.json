@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T17:04:12+00:00",
+  "generated_at_utc": "2026-12-19T21:18:17+00:00",
   "validation": "URL format and public address checks; backup ranking; URL dedup; DNS-family lookup. No bandwidth/stream tests.",
   "count": {
     "all": 14563,
@@ -7,7 +7,7 @@
     "global": 13616,
     "loop": 2258,
     "ipv4": 14101,
-    "ipv6": 4838
+    "ipv6": 4836
   },
   "candidates": 16773,
   "discarded": {
