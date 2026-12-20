@@ -744,7 +744,7 @@ http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 tvg-id="GuangzhouTV.cn@SD" tvg-logo="https://i.imgur.com/ff3KQXp.png" group-title="国内 · General",Guangzhou TV
 https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 #EXTINF:-1 tvg-id="GuizhouTV.cn@SD" tvg-logo="https://i.imgur.com/nkcKCdr.png" group-title="国内 · General",Guizhou TV
-http://183.207.248.71/gitv/live1/G_GUIZHOU/G_GUIZHOU
+https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 #EXTINF:-1 tvg-name="Hao FM" tvg-logo="https://live.fanmingming.cn/tv/Hao FM.png" group-title="国内 · 📻广播电台",Hao FM
 https://22283.live.streamtheworld.com/HAO_963AAC.aac
 #EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn@SD" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="国内 · News",Harbin Comprehensive News Channel
