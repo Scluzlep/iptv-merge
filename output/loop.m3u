@@ -203,7 +203,7 @@ https://jmp2.uk/plu-68679fc6bb46d0bdd38ac9a4.m3u8
 https://jmp2.uk/plu-5e84f54a82f05300080e6746.m3u8
 #EXTINF:-1 tvg-id="AmericasTestKitchen.us@SD" group-title="轮播 / FAST · 影视动漫",America's Test Kitchen
 https://pb-zwcfuzg8t5abc.akamaized.net/Americas_Test_Kitchen.m3u8
-#EXTINF:-1 tvg-id="AmericasVoiceNews.us@SD" group-title="轮播 / FAST · 影视动漫",America's Voice News
+#EXTINF:-1 tvg-id="RealAmericasVoice.us@SD" group-title="轮播 / FAST · 影视动漫",America's Voice News
 https://jmp2.uk/plu-5e1f7da4bc7d740009831259.m3u8
 #EXTINF:-1 tvg-id="Anaylos7.us@Spain" tvg-logo="https://i.imgur.com/X5g6gXS.png" group-title="轮播 / FAST · Series",Ana y los 7
 https://jmp2.uk/plu-5f1acce7f17797000718f9be.m3u8
@@ -1541,7 +1541,7 @@ https://jmp2.uk/plu-62cc00b3b821cf00070f82c3.m3u8
 https://jmp2.uk/plu-62cc0120880c890007191016.m3u8
 #EXTINF:-1 tvg-id="" group-title="轮播 / FAST · 影视动漫",Go Go Gadget!
 https://jmp2.uk/plu-667f3852efa2a10008e1e514.m3u8
-#EXTINF:-1 tvg-id="GolazoNetwork.us@SD" group-title="轮播 / FAST · 影视动漫",Golazo Network
+#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us@SD" group-title="轮播 / FAST · 影视动漫",Golazo Network
 https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
 #EXTINF:-1 tvg-id="GoldenEagleCartoon.cn@SD" tvg-logo="https://i.imgur.com/xfVHrKQ.png" group-title="轮播 / FAST · Animation;Kids",Golden Eagle Cartoon
 http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8

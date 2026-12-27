@@ -1516,7 +1516,7 @@ https://pb-zwcfuzg8t5abc.akamaized.net/Americas_Test_Kitchen.m3u8
 https://jmp2.uk/plu-5e84f54a82f05300080e6746.m3u8
 #EXTINF:-1 tvg-id="AmericasVoice.us@SD" tvg-logo="" group-title="国际 · News",America's Voice
 https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8
-#EXTINF:-1 tvg-id="AmericasVoiceNews.us@SD" group-title="国际 · 电视",America's Voice News
+#EXTINF:-1 tvg-id="RealAmericasVoice.us@SD" group-title="国际 · 电视",America's Voice News
 https://jmp2.uk/plu-5e1f7da4bc7d740009831259.m3u8
 #EXTINF:-1 tvg-id="AmericasVoiceNews.us@SD" tvg-logo="https://i.imgur.com/C4w0eYC.png" group-title="国际 · News",America's Voice News
 https://jmp2.uk/plu-5e1f7da4bc7d740009831259.m3u8
@@ -9081,7 +9081,7 @@ https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
 https://zuzenean.goienamedia.eus/goiena-telebista.m3u8
 #EXTINF:-1 tvg-id="GoierriIrratiTelebista.es@SD" tvg-logo="https://i.imgur.com/AHOYcAq.png" group-title="国际 · General",Goierri Irrati Telebista
 https://streaming.gitb.eus/hls/z.m3u8
-#EXTINF:-1 tvg-id="GolazoNetwork.us@SD" group-title="国际 · 电视",Golazo Network
+#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us@SD" group-title="国际 · 电视",Golazo Network
 https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
 #EXTINF:-1 tvg-id="GolazoNetwork.us@SD" tvg-logo="https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png" group-title="国际 · Sports",Golazo Network
 https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
