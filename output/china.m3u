@@ -729,7 +729,7 @@ http://89.187.177.137:8081/&FLIX/index.m3u8
 http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 #EXTINF:-1 tvg-id="FujianComprehensiveChannel.cn@SD" tvg-logo="https://i.imgur.com/rePTGa6.png" group-title="国内 · General",Fujian Comprehensive Channel
 http://120.39.52.202:5140/福建综合
-#EXTINF:-1 tvg-id="FujianStraitsTV.cn@SD" tvg-logo="https://i.imgur.com/oNM7aiL.png" group-title="国内 · Undefined",Fujian Straits TV
+#EXTINF:-1 tvg-id="FujianStraitsTV.cn@SD" tvg-logo="https://i.imgur.com/oNM7aiL.png" group-title="国内 · General",Fujian Straits TV
 http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 #EXTINF:-1 tvg-name="FXX" tvg-logo="https://live.fanmingming.cn/tv/FXX.png" group-title="国内 · 🌏国际电视",FXX
 http://livex.pop-app.live/s4n/poplive/ch523/playlist.m3u8
